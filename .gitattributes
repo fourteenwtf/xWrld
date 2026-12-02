@@ -1,0 +1,12 @@
+# Textos com fim de linha LF no repositório e nos pacotes (o atualizador
+# confere o SHA-256 exatamente do jeito que o arquivo está no GitHub).
+* text=auto eol=lf
+
+# Scripts do Windows ficam exatamente como estão (CRLF).
+*.bat -text
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.zip binary
